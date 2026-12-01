@@ -4,13 +4,10 @@
   <img src="https://img.shields.io/github/stars/victorcarre6?affiliations=OWNER&style=social" />
 </p>
 
-I'm an AI Engineer at **Do It Now**, with a PhD in chemistry (photocatalysis).
-I specialize in building autonomous agentic systems and advanced RAG architectures that turn complex data into actionable insights.
+I'm an AI Engineer working at the interface of autonomous and computing systems. I have as well a PhD in chemical sciences (photocatalysis and processes engineering).
+My interest are evenly distributed between these two field, with some projects exploiting best sides of both worlds.
 
 Whether it's optimizing industrial processes or automating scientific monitoring, I design custom, sovereign solutions that prioritize data privacy and technical rigor.
-For French speakers, feel free to visit [my website](https://www.victorcarre.com) with my portfolio and articles!
-
-
 
 ### Local AI, autonomous systems and SysOps
 
