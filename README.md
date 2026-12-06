@@ -9,7 +9,7 @@ My interest are evenly distributed between these two field, with some projects e
 
 Whether it's optimizing industrial processes or automating scientific monitoring, I design custom, sovereign solutions that prioritize data privacy and technical rigor.
 
-### Local AI, autonomous systems and SysOps
+### Local AI, autonomous systems and AIOps
 
 <img src="https://img.shields.io/badge/Ollama-black?logo=ollama&logoColor=white" /> <img src="https://img.shields.io/badge/llama.cpp-333333" /> <img src="https://img.shields.io/badge/Docker-2496ED?logo=docker&logoColor=white" /> <img src="https://img.shields.io/badge/MCP-555555" /> <img src="https://img.shields.io/badge/FastAPI-009688?logo=fastapi&logoColor=white" /> <img src="https://img.shields.io/badge/React-20232A?logo=react&logoColor=61DAFB" /> <img src="https://img.shields.io/badge/PostgreSQL-4169E1?logo=postgresql&logoColor=white" /> <img src="https://img.shields.io/badge/SearXNG-3050FF" /> <img src="https://img.shields.io/badge/Telegram-26A5E4?logo=telegram&logoColor=white" />
 
@@ -57,13 +57,6 @@ Whether it's optimizing industrial processes or automating scientific monitoring
   <img src="https://img.shields.io/badge/Open%20Science-green?logo=openaccess&logoColor=white" />
 
   Development of an expert model specialized in agrochemical law through fine-tuning open-weight models. The goal is to consistently outperform generalist LLMs on compliance, authorization, and substance status queries within French and European regulatory frameworks.
-
-
-### Agentic AI for autonomous computing
-
-<img src="https://img.shields.io/badge/LangGraph-000000?logo=langchain&logoColor=white" /> <img src="https://img.shields.io/badge/MCP-555555" /> <img src="https://img.shields.io/badge/Slurm-0B3D91" /> <img src="https://img.shields.io/badge/Langfuse-111111" />
-
-AI agents that operate systems through typed MCP tools, with human approval and post-action verification.
 
 ### AI for science
 
