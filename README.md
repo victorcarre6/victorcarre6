@@ -4,8 +4,8 @@
   <img src="https://img.shields.io/github/stars/victorcarre6?affiliations=OWNER&style=social" />
 </p>
 
-I'm an AI Engineer working at the interface of autonomous and computing systems. I have as well a PhD in chemical sciences (photocatalysis and processes engineering).
-My interest are evenly distributed between these two field, with some projects exploiting best sides of both worlds.
+I'm an AI Engineer working at the interface of autonomous and computing systems, with a PhD in chemical sciences (stochastic systems, photocatalysis and processes engineering).
+My interest are evenly distributed between these two field, with some projects exploiting best sides of both worlds : I have strong interest with AI applied to scientific systems (such as autonomous surveys and experiment designs, see **[Alexandria](https://github.com/victorcarre6/alexandria)**), as well as agentic AI applied to scientific discoveries (see **[Astropede](https://github.com/victorcarre6/astropede)**).
 
 Whether it's optimizing industrial processes or automating scientific monitoring, I design custom, sovereign solutions that prioritize data privacy and technical rigor.
 
